@@ -80,6 +80,7 @@ public/           the browser app (HTML, CSS, JS)
 tests/e2e/        Playwright tests and the fake Google/YouTube server
 .github/          CI, release and Dependabot configuration
 start.bat         Windows: double-click to start the app and open the browser
+bash-start.sh     Bash: start the app and open the browser
 ```
 
 ## Getting started
@@ -111,6 +112,9 @@ the YouTube Data API v3 enabled and an OAuth client whose redirect URI is
 app and open it in your browser. Close its window to stop the app. To put it on
 your desktop: right-click `start.bat` → **Show more options** → **Send to** →
 **Desktop (create shortcut)**.
+
+**Bash shortcut:** in Git Bash, or a terminal on Mac or Linux, run `./bash-start.sh` to
+do the same. Press Ctrl+C to stop the app.
 
 Google will warn that the app isn't verified yet. That's expected for your own
 project: click **Continue**, and tick both YouTube permission boxes.

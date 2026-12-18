@@ -1,6 +1,9 @@
 # Windows batch files need Windows line endings
 *.bat text eol=crlf
 
+# Shell scripts need Unix line endings, even on Windows
+*.sh text eol=lf
+
 # Left out of release zips: development and CI files
 /.github export-ignore
 /tests export-ignore
